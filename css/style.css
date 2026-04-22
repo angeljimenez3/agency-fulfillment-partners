@@ -92,28 +92,12 @@ ul { list-style: none; }
 .logo {
   display: flex;
   align-items: center;
-  gap: 10px;
   flex-shrink: 0;
 }
 
-.logo-mark {
-  font-family: var(--font-heading);
-  font-weight: 900;
-  font-size: 20px;
-  color: var(--green);
-  background: var(--green-dim);
-  padding: 6px 10px;
-  border-radius: var(--radius-sm);
-  letter-spacing: 1px;
-  line-height: 1;
-}
-
-.logo-text {
-  font-family: var(--font-heading);
-  font-weight: 600;
-  font-size: 14px;
-  color: var(--white);
-  letter-spacing: -0.02em;
+.logo-img {
+  height: 36px;
+  width: auto;
 }
 
 .header-nav {
@@ -1124,9 +1108,9 @@ ul { list-style: none; }
   gap: 12px;
 }
 
-.footer-tagline {
-  font-size: 14px;
-  color: var(--text-dim);
+.footer-logo {
+  height: 40px;
+  width: auto;
 }
 
 .footer-links {
